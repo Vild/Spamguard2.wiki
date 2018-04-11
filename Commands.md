@@ -1,4 +1,4 @@
-`!help` / `!h`: Shows this help menu
+`!help` / `!h` / `!commands`: Get link to wiki
 
 `!points` / `!p`: Check your current points
 
